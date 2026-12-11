@@ -85,13 +85,18 @@ button{font:inherit;cursor:pointer;border:0}
 .val{font-size:17px;font-weight:600}
 .sub{font-size:13px;color:var(--mute)}
 .ticket a{color:var(--gold2)}
+.cal{display:flex!important;flex-direction:column;padding:0;overflow:hidden;background:#fff!important;line-height:1}
+.cal span{display:block;width:100%;background:var(--gold);color:#2a0d1a;font-size:9px;font-weight:700;letter-spacing:.08em;text-align:center;padding:3px 0}
+.cal b{display:block;flex:1;color:#1a1116;font-size:17px;font-weight:700;text-align:center;padding-top:3px}
+.times span{display:block;white-space:nowrap}
+.times b{color:var(--ink);font-weight:600}
 .count{display:flex;gap:8px;justify-content:center;margin:18px 0 4px}
 .count div{min-width:64px;text-align:center;padding:8px 6px;border:1px solid var(--line);border-radius:12px}
 .count b{display:block;font-size:22px;color:var(--gold)}
 .count span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 </style>
 <section class="ticket" aria-label="Date details">
-  <div class="row reveal"><div class="ic">📅</div><div><div class="lbl">When</div><div class="val">Saturday, December 12</div><div class="sub">Pickup 7:00 PM · Dinner around 7:30–7:35 PM<br>Home before 10:00 PM 🌙</div></div></div>
+  <div class="row reveal"><div class="ic cal" aria-hidden="true"><span>DEC</span><b>12</b></div><div><div class="lbl">When</div><div class="val">Saturday, December 12</div><div class="sub times"><span>🚗 Pickup · <b>7:00 PM</b></span><span>🍜 Dinner · <b>7:30–7:35 PM</b></span><span>🌙 Home · <b>before 10:00 PM</b></span></div></div></div>
   <div class="row reveal"><div class="ic"><span class="car">🚗</span></div><div><div class="lbl">Pickup</div><div class="val">I'll be outside by 7:00 PM</div><div class="sub">With flowers 💐 We'll pull up to Who Wanna Pho around 7:30–7:35.</div></div></div>
   <div class="row reveal"><div class="ic steamy"><i></i><i></i><i></i>🍜</div><div><div class="lbl">Where</div><div class="val">Who Wanna Pho</div><div class="sub">1126 Euclid Ave NE, Atlanta, GA 30307<br>Little Five Points · Vietnamese, pho &amp; boba</div><div class="sub" style="margin-top:4px"><a href="https://www.google.com/maps/search/?api=1&query=Who+Wanna+Pho+1126+Euclid+Ave+NE+Atlanta+GA+30307" target="_blank" rel="noopener">Open in Maps ↗</a></div></div></div>
 </section>
