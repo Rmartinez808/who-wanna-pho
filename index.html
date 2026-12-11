@@ -434,11 +434,12 @@ textarea:focus,input:focus{outline:2px solid var(--gold);outline-offset:1px}
       navigator.clipboard.writeText(summaryText(s)).then(function(){copy.textContent='Copied ✓ paste it in a text to Robert'}).catch(function(){copy.textContent='Copy blocked. Screenshot this instead 📸'});
     });
     var again=document.createElement('button');again.className='ghost';again.textContent='Change answer';
-    again.addEventListener('click',function(){d.classList.add('hide');$('form').classList.remove('hide')});
+    again.addEventListener('click',function(){try{localStorage.removeItem('marcyAnswer')}catch(e){}d.classList.add('hide');$('form').classList.remove('hide')});
     row.appendChild(copy);row.appendChild(again);d.appendChild(row);
     d.scrollIntoView({behavior:'smooth',block:'start'});
   }
 
+  try{if(/reset/.test(location.search)){localStorage.removeItem('marcyAnswer');history.replaceState(null,'',location.pathname)}}catch(e){}
   try{var ls=JSON.parse(localStorage.getItem('marcyAnswer')||'null');if(ls&&ls.answer)saved=ls}catch(e){}
   if(saved&&saved.answer)showDone(saved);
 
